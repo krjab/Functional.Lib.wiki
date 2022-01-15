@@ -6,7 +6,7 @@ Avoid having to check for null values with usage of _Option_ and _Either_.
 
 # Code examples
 
-## How to use an _Optional_:
+## How to use an _Option_:
 `	
 	
 	       string inputString = "123";
